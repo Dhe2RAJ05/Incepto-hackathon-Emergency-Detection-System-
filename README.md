@@ -1,0 +1,1 @@
+# Incepto-hackathon-Emergency-Detection-System-
