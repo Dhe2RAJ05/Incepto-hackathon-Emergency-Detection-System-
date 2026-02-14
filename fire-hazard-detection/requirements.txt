@@ -1,0 +1,7 @@
+gradio
+transformers
+torch
+pillow
+opencv-python
+ultralytics
+huggingface_hub

@@ -1,0 +1,6 @@
+transformers
+torch
+opencv-python
+pillow
+gradio
+timm

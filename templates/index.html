@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vigilo — AI Threat Detection</title>
+  <meta name="description" content="Upload a video and let Vigilo's AI detect fire, accidents, and violence in real-time." />
+  <link rel="stylesheet" href="/static/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <h1>🛡️ Vigilo</h1>
+    <p class="tagline">AI-Powered Threat Detection from Video</p>
+    <div class="detection-badges">
+      <span class="badge fire">🔥 Fire</span>
+      <span class="badge accident">🚗 Accident</span>
+      <span class="badge violence">👊 Violence</span>
+    </div>
+  </header>
+
+  <!-- Main Card -->
+  <main class="container">
+    <div class="card">
+
+      <!-- Drop Zone -->
+      <div class="drop-zone" id="dropZone">
+        <span class="icon">📁</span>
+        <h3>Drop your video here</h3>
+        <p>or click to browse &nbsp;·&nbsp; MP4 · AVI · MOV · MKV</p>
+        <input type="file" id="fileInput" accept="video/*" />
+      </div>
+
+      <!-- Selected File -->
+      <div class="file-info" id="fileInfo">
+        <span class="file-icon">🎬</span>
+        <div class="file-details">
+          <div class="file-name" id="fileName"></div>
+          <div class="file-size" id="fileSize"></div>
+        </div>
+        <button class="remove-btn" id="removeBtn" title="Remove file">✕</button>
+      </div>
+
+      <!-- Upload Button -->
+      <button class="upload-btn" id="uploadBtn">🚀 Analyze Video</button>
+
+      <!-- Progress -->
+      <div class="progress-section" id="progressSection">
+        <div class="progress-header">
+          <span class="progress-label" id="progressLabel">
+            <span class="spinner"></span> Uploading…
+          </span>
+          <span class="progress-pct" id="progressPct">0%</span>
+        </div>
+        <div class="progress-bar-track">
+          <div class="progress-bar-fill" id="progressFill"></div>
+        </div>
+      </div>
+
+      <!-- Status Message -->
+      <div class="status-msg" id="statusMsg"></div>
+
+      <!-- Download Button -->
+      <a class="download-btn" id="downloadBtn">⬇ Download Analyzed Video</a>
+
+      <!-- Reset -->
+      <button class="reset-btn" id="resetBtn">↻ Analyze Another Video</button>
+
+    </div>
+  </main>
+
+  <footer class="footer">Vigilo © 2026 — Intelligent Surveillance</footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
